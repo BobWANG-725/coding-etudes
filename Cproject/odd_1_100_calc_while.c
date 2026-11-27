@@ -6,7 +6,7 @@ int main(void)
 
     while (i <= 100)
     {
-        if (i % 2 == 1) { sum = sum + i; }
+        if (i % 2 == 1) { sum += i; }
         i++;
     }
 
