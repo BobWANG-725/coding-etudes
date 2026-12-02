@@ -21,6 +21,7 @@ int main(void)
     case 10: printf("October\n"); break;
     case 11: printf("November\n"); break;
     case 12: printf("December\n"); break;
+    
     default: printf("输入无效，请重新输入\n");
     }
 

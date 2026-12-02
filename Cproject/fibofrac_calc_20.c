@@ -2,12 +2,12 @@
 #include <stdio.h>
 int main(void)
 {
-    int fib_1 = 2, fib_2 = 1, t, i = 1;
-    double frac, sum = 0.0;
+    int t, i = 1;
+    double  fib_1 = 2.0, fib_2 = 1.0, frac, sum = 0.0;
 
     while (i <= 20)
     {
-        frac = (double)fib_1 / fib_2;
+        frac = fib_1 / fib_2;
         sum += frac;
 
         t = fib_1 + fib_2;
