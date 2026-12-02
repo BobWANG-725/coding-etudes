@@ -1,3 +1,4 @@
+/* 额外布置 */
 #include <stdio.h>
 int main(void)
 {
