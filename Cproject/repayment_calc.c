@@ -7,7 +7,7 @@ int main(void)
     double repay_per_month = 386.66;
     double prncpl_remain_m1, prncpl_remain_m2, prncpl_remain_m3;
 
-    //每月还款后剩余本金，教材原文称“剩余的需还款金额”，这里按照教材
+    /* 每月还款后剩余本金，教材原文称“剩余的需还款金额”，这里按照教材 */
     prncpl_remain_m1 = val_loan * (1.0 + rate_year / 12.0) - repay_per_month;
     prncpl_remain_m2 = prncpl_remain_m1 * (1.0 + rate_year / 12.0) - repay_per_month;
     prncpl_remain_m3 = prncpl_remain_m2 * (1.0 + rate_year / 12.0) - repay_per_month;

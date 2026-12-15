@@ -2,12 +2,12 @@
 #include <stdio.h>
 int main(void)
 {
+    int i;
     double e = 0.0;
     double fac_denom = 1.0, frac = 1.0;
 
-    for (int i = 1; i <= 20; i++)
-    //第 i 轮循环加的是 1 / (i - 1)!
-    {
+    for (i = 1; i <= 20; i++) {
+        /* 第 i 轮循环加的是 1 / (i - 1)! */
         frac = 1.0 / fac_denom;
         e += frac;
 

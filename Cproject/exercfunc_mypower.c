@@ -12,20 +12,20 @@ int main(void)
 
 double mypower(double x, int y)
 {
+    double p = 1.0;
+    int sig = 1, i;
+
     if (x == 0.0 && y <= 0) {
         printf("ERROR: 0 的非正数次幂未定义\n");
         return 0.0;
     }
-
-    double p = 1.0;          
-    int sig = 1;    // 记录指数正负
 
     if (y < 0) {
         sig = -1;
         y = -y;
     }
 
-    for (int i = 0; i < y; i++) {
+    for (i = 0; i < y; i++) {
         p *= x;
     }
 

@@ -6,7 +6,8 @@
             "type": "shell",
             "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe",
             "args": [
-                "-std=c99",
+                "-std=c89",
+                "-pedantic-errors",
                 "-Wall",
                 "-Wextra",
                 "-g",

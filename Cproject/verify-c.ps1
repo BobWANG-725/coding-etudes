@@ -59,7 +59,7 @@ if (Test-Path $exe) {
 
 Write-Host ''
 Write-Host "Compiling $source -> $exe ..."
-& $gcc -std=c99 -Wall -Wextra -g $source -o $exe
+& $gcc -std=c89 -pedantic-errors -Wall -Wextra -g $source -o $exe
 if ($LASTEXITCODE -ne 0) {
     Write-Host '[FAIL] compilation failed.' -ForegroundColor Red
     exit $LASTEXITCODE

@@ -14,10 +14,9 @@ int main(void)
 
 int aa_add(int a, int n)
 {
-    int sum = 0, term = 0;
+    int sum = 0, term = 0, i;
 
-    for (int i = 1; i <= n; i++)
-    {   
+    for (i = 1; i <= n; i++) {
         term = 10 * term + a;
         sum += term;
     }

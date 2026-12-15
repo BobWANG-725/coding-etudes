@@ -6,15 +6,14 @@ int main(void)
     double fac_denom = 1.0, frac = 1.0;
     int i = 1;
 
-    while (frac >= 1e-4)
-    {
+    while (frac >= 1e-4) {
         frac = 1.0 / fac_denom;
         e += frac;
 
         fac_denom *= i;
         i++;
     }
-    
+
     printf("自然常数 e 按照泰勒展开式累加至最后一项首次小于 10^{-4} 的近似值为 %.6f\n", e);
 
     return 0;

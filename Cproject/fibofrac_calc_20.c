@@ -2,11 +2,10 @@
 #include <stdio.h>
 int main(void)
 {
-    int t, i = 1;
-    double  fib_1 = 2.0, fib_2 = 1.0, frac, sum = 0.0;
+    double fib_1 = 2.0, fib_2 = 1.0, t, frac, sum = 0.0;
+    int i = 1;
 
-    while (i <= 20)
-    {
+    while (i <= 20) {
         frac = fib_1 / fib_2;
         sum += frac;
 
@@ -16,7 +15,7 @@ int main(void)
 
         i++;
     }
-    
+
     printf("分数序列 Fib_{n+1} / Fib_n（n >= 1） 的前 20 项和为 %.2f\n", sum);
 
     return 0;
