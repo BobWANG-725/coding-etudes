@@ -1,7 +1,6 @@
 /* 张书云《C语言程序设计（第2版）》p. 60 题目4. (3) */
 #include <stdio.h>
-int main(void)
-{
+int main(void) {
     double val_loan = 20000.00;
     double rate_year = 0.06;
     double repay_per_month = 386.66;

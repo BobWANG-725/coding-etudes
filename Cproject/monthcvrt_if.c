@@ -1,7 +1,6 @@
 /* 课件题目 */
 #include <stdio.h>
-int main(void)
-{
+int main(void) {
     int m;
 
     printf("输入月份数字：\n");

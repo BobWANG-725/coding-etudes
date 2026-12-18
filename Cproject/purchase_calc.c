@@ -1,7 +1,6 @@
 /* 张书云《C语言程序设计（第2版）》p. 89 题目3. (1) */
 #include <stdio.h>
-int main(void)
-{
+int main(void) {
     float val_purc, val_discnt;
 
     printf("====@=购货款计算器=@====\n输入购货面额（不带单位）：\n");

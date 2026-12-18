@@ -1,7 +1,6 @@
 /* 额外布置 */
 #include <stdio.h>
-int main(void)
-{
+int main(void) {
     int a, b;
 
     for (a = 1; a <= 4; a++) {

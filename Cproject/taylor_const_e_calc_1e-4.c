@@ -1,7 +1,6 @@
 /* 张书云《C语言程序设计（第2版）》p. 89 题目3. (4) ② */
 #include <stdio.h>
-int main(void)
-{
+int main(void) {
     double e = 0.0;
     double fac_denom = 1.0, frac = 1.0;
     int i = 1;

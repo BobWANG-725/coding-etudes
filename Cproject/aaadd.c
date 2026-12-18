@@ -1,7 +1,6 @@
 #include <stdio.h>
 int aa_add(int a, int n);
-int main(void)
-{
+int main(void) {
     int a, n;
 
     printf("输入个位数 a 和项数 n：\n");
@@ -12,8 +11,7 @@ int main(void)
     return 0;
 }
 
-int aa_add(int a, int n)
-{
+int aa_add(int a, int n) {
     int sum = 0, term = 0, i;
 
     for (i = 1; i <= n; i++) {

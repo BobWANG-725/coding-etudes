@@ -1,7 +1,6 @@
 /* 张书云《C语言程序设计（第2版）》p. 89 题目3. (3) */
 #include <stdio.h>
-int main(void)
-{
+int main(void) {
     double fib_1 = 2.0, fib_2 = 1.0, t, frac, sum = 0.0;
     int i = 1;
 

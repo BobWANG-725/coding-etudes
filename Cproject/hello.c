@@ -3,8 +3,7 @@
 /* 用来验证环境是否配好的最小程序。
    编译通过 + 打印出下面两行，则 gcc 和 VS Code 都通了。 */
 
-int main(void)
-{
+int main(void) {
     int a = 7;
     int b = 2;
 

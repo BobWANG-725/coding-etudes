@@ -1,7 +1,6 @@
 /* 额外布置 */
 #include <stdio.h>
-int main(void)
-{
+int main(void) {
     float val_purc, val_discnt;
     int det_discnt;
 

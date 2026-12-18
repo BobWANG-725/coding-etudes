@@ -1,7 +1,6 @@
 #include <stdio.h>
 double fibfrac(int N);
-int main(void)
-{
+int main(void) {
     int N = 0;
 
     printf("输入待计算的项数 N：\n");
@@ -12,8 +11,7 @@ int main(void)
     return 0;
 }
 
-double fibfrac(int N)
-{
+double fibfrac(int N) {
     double fib_1 = 2.0, fib_2 = 1.0, t, frac, sum = 0.0;
     int i;
 

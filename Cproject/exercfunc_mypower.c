@@ -1,7 +1,6 @@
 #include <stdio.h>
 double mypower(double x, int y);
-int main(void)
-{
+int main(void) {
     double a = 5.0;
     int n = 5;
 
@@ -10,8 +9,7 @@ int main(void)
     return 0;
 }
 
-double mypower(double x, int y)
-{
+double mypower(double x, int y) {
     double p = 1.0;
     int sig = 1, i;
 

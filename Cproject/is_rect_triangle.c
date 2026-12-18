@@ -2,8 +2,7 @@
 #include <stdio.h>
 #include <math.h>
 #define EPS 1e-7
-int main(void)
-{
+int main(void) {
     double a, b, c;
 
     printf("输入三角形的三边长：\n");
