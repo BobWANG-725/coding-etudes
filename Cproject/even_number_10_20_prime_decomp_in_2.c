@@ -1,3 +1,4 @@
+/* 张书云《C语言程序设计（第2版）》p. 128 题目3. (4) */
 #include <stdio.h>
 int is_prime(int a);
 void decomp_in_2(int even);
@@ -19,9 +20,7 @@ int is_prime(int a) {
     if (a < 2) { return 0; }
 
     for (i = 2; i * i <= a; i++) {  /* 当 a == 2 时不满足表达式 2，直接跳过循环返回 1 */
-        if (a % i == 0) {
-            return 0;
-        }
+        if (a % i == 0) { return 0; }
     }
 
     return 1;

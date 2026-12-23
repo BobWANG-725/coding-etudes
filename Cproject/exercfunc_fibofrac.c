@@ -1,3 +1,4 @@
+/* 张书云《C语言程序设计（第2版）》p. 128 题目 3. (2) */
 #include <stdio.h>
 double fibfrac(int N);
 int main(void) {

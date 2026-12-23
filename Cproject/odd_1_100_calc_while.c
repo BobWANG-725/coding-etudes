@@ -4,9 +4,7 @@ int main(void) {
     int i = 1, sum = 0;
 
     while (i <= 100) {
-        if (i % 2 == 1) {
-            sum += i;
-        }
+        if (i % 2 == 1) { sum += i; }
         i++;
     }
 

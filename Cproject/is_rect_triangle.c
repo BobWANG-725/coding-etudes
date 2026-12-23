@@ -10,11 +10,8 @@ int main(void) {
 
     if (fabs(a * a + b * b - c * c) < EPS ||
         fabs(a * a + c * c - b * b) < EPS ||
-        fabs(b * b + c * c - a * a) < EPS) {
-        printf("该三角形是直角三角形\n");
-    } else {
-        printf("该三角形不是直角三角形\n");
-    }
+        fabs(b * b + c * c - a * a) < EPS) { printf("该三角形是直角三角形\n"); }
+    else { printf("该三角形不是直角三角形\n"); }
 
     return 0;
 }

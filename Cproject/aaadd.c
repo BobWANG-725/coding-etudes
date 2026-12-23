@@ -1,3 +1,4 @@
+/* 张书云《C语言程序设计（第2版）》p. 128 题目3. (3) */
 #include <stdio.h>
 int aa_add(int a, int n);
 int main(void) {

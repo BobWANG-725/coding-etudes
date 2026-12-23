@@ -1,3 +1,4 @@
+/* 张书云《C语言程序设计（第2版）》p. 128 题目3. (1) */
 #include <stdio.h>
 double mypower(double x, int y);
 int main(void) {
@@ -27,9 +28,7 @@ double mypower(double x, int y) {
         p *= x;
     }
 
-    if (sig == -1) {
-        p = 1.0 / p;
-    }
+    if (sig == -1) { p = 1.0 / p; }
 
     return p;
 }

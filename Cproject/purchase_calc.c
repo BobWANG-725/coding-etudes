@@ -15,9 +15,7 @@ int main(void) {
     } else if (val_purc > 1000) {
         val_discnt = 0.8 * val_purc;
         printf("实际货款：%.2f 元\n", val_discnt);
-    } else {
-        printf("输入无效，请重新输入\n");
-    }
+    } else { printf("输入无效，请重新输入\n"); }
 
     return 0;
 }
